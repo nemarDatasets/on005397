@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Affordances of stairs",
-  "description": "This dataset comprises EEG recordings and behavioural responses collected while participants viewed images of scenes and rated aesthetic properties (beauty, complexity, interestingness) or judged their appropriateness for reading or social activities. The study investigates perceived affordances of environments, particularly staircases, using neural and behavioural measures. Full stimulus images and extracted behavioural data accompany the raw EEG recordings.",
-  "methods_description": "Participants viewed images of scenes and rated their aesthetic properties (beauty, complexity, interestingness) or their appropriateness for a reading or social activity, while EEG was recorded. Behavioural responses were also collected and extracted from the EEG event markers for convenience.",
+  "description": "An EEG and behavioural dataset in which participants viewed images of scenes (stairs) and rated either their aesthetic properties (beauty, complexity, interestingness) or their appropriateness for a reading or social activity. The dataset investigates cortical responses to environmental affordances and the intention to act. It includes raw EEG, behavioural ratings extracted from EEG events, and the full stimulus set with identifiable file names.",
+  "methods_description": "Participants viewed images of scenes while EEG was recorded and rated them on aesthetic dimensions (beauty, complexity, interestingness) or on appropriateness for a reading or social activity.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,19 @@
       "term": "EEG"
     },
     {
-      "term": "aesthetics"
-    },
-    {
       "term": "affordances"
     },
     {
-      "term": "scene perception"
+      "term": "stairs"
+    },
+    {
+      "term": "aesthetic judgment"
     },
     {
       "term": "environmental psychology"
     },
     {
-      "term": "stairs"
+      "term": "scene perception"
     }
   ],
   "related_identifiers": [
@@ -45,7 +45,7 @@
     {
       "identifier": "10.1016/j.jenvp.2025.102528",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.18112/openneuro.ds005397.v1.0.4",
@@ -64,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "13.0 GB (144 files)"
+    "12.10 GB (144 files)"
   ],
   "formats": [
     ".csv",
